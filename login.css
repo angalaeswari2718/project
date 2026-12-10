@@ -92,7 +92,7 @@ button {
 }
 
 button:hover {
-    background: #764ba2;
+    background:red;
 }
 
 .signup {
