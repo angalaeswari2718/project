@@ -61,7 +61,7 @@ body {
 }
 
 .input-group input:focus {
-    border-color: #667eea;
+    border-color: gold;
     box-shadow: 0 0 5px rgba(102,126,234,0.3);
 }
 
